@@ -21,7 +21,7 @@
 
 <div class="Box-body markdown-body">
   <div align="center">
-     <h1><a href="https://mockterview.xyz" rel="nofollow"> Techterview 바로가기 👨‍💻</a> 
+     <h1><a href="https://mockterview.xyz" rel="nofollow"> Mockterview 바로가기 👨‍💻</a> 
   </div>
 </div>
 
